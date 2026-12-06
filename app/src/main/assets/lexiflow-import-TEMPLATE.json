@@ -1,0 +1,37 @@
+{
+  "_template": true,
+  "format": "lexiflow-lesson",
+  "version": 1,
+  "lessons": [
+    {
+      "id": "OPTIONAL stable id, e.g. day-012-travel. Leave out to auto-generate from topic+title+day",
+      "topic": "Topic name",
+      "title": "Lesson title",
+      "day": 1,
+      "originalText": "The COMPLETE original lesson text, copied exactly.",
+      "vocabulary": [
+        {
+          "word": "english word",
+          "meaning": "translation or meaning if supplied",
+          "definition": "definition",
+          "pronunciation": "optional respelling",
+          "partOfSpeech": "noun | verb | adjective ...",
+          "examples": ["Example sentence 1.", "Example sentence 2."],
+          "wordFamily": ["word", "wordy"],
+          "collocations": ["make a decision"],
+          "level": "A1-C2 or easy | medium | hard",
+          "notes": "any other supplied detail"
+        }
+      ],
+      "phrases": [
+        { "phrase": "expression or chunk", "meaning": "meaning", "usage": "when to use it", "examples": ["Example."] }
+      ],
+      "grammar": [ { "title": "Rule name", "explanation": "Explanation", "examples": ["Example."] } ],
+      "topicNotes": [ { "title": "Heading", "text": "Explanation text" } ],
+      "questions": [ { "question": "Question text", "answer": "Answer text", "explanation": "optional" } ],
+      "exercises": [ { "prompt": "Exercise text", "answer": "optional answer" } ],
+      "speakingPrompts": [ { "prompt": "Speaking prompt" } ],
+      "uncategorized": [ { "title": "Heading", "text": "Anything that fits nowhere else" } ]
+    }
+  ]
+}
